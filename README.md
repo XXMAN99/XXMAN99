@@ -1,16 +1,18 @@
-## Hi there 👋
+# Laos Travel Guide - laos.vip
 
-<!--
-**XXMAN99/XXMAN99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build and maintain **[laos.vip](https://www.laos.vip)** - a free, bilingual (EN/CN) Laos travel information site.
 
-Here are some ideas to get you started:
+## What you will find there
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Visas**: the 15-country visa-free list, visa on arrival vs e-Visa, rules by nationality
+- **China-Laos Railway**: tickets, border crossing at Mohan-Boten, timetables
+- **Itineraries**: 5 / 7 / 10-day plans plus family and slow-travel variants
+- **Practical**: SIM cards and eSIM, money and budgets, safety, festivals
+
+Every time-sensitive fact carries the date it was last checked.
+
+## Links
+
+- Website: https://www.laos.vip
+- Visa guide: https://www.laos.vip/visa/overview/
+- Railway guide: https://www.laos.vip/transport/china-laos-railway/

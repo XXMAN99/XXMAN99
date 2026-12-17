@@ -16,3 +16,5 @@ Every time-sensitive fact carries the date it was last checked.
 - Website: https://www.laos.vip
 - Visa guide: https://www.laos.vip/visa/overview/
 - Railway guide: https://www.laos.vip/transport/china-laos-railway/
+- Railway guide (Chinese): https://www.laos.vip/zh/transport/china-laos-railway/
+- Railway fares, checked against the April 2026 kip prices: https://www.laos.vip/zh/transport/railway-fares/
